@@ -46,7 +46,7 @@ Please use [this link](https://docs.google.com/document/d/142YpKV7fJ49zaBZkSBekb
   * Experience with numerical solution of ordinary differential equations. 
   * Familiarity with PyTorch.  
 
-## Difficultly Level
+## Difficulty Level
 Advanced
 
 ## Mentors

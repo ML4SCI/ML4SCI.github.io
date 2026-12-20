@@ -38,7 +38,7 @@ archives and be open for subscription and posting by the public.
   - common packaging
 - **Best practices**. Defining a number of best practices that will allow building up complex systems.
   - common building instructions (e.g. configure/make )
-  - co-existance of multiple versions
+  - co-existence of multiple versions
   - binary installation relocatability  
   - setting-up runtime environment
   - interface when used by other packages

@@ -51,7 +51,7 @@ Please use [this link](https://docs.google.com/document/d/1imoMEyC0r5IESonwgA7BT
   * [Sergei Gleyzer](mailto:ml4-sci@cern.ch) (University of Alabama)
   * [Konstantin Matchev](mailto:ml4-sci@cern.ch) (University of Alabama)
   * [Emanuele Usai](mailto:ml4-sci@cern.ch) (University of Alabama)
-  * [Marçal Comajoan Cara](mailto:ml4-sci@cern.ch) (Polytecnic University of Catalonia)
+  * [Marçal Comajoan Cara](mailto:ml4-sci@cern.ch) (Polytechnic University of Catalonia)
 
 
 ## Links

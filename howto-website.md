@@ -41,7 +41,7 @@ In the *front-matter* (but not in the text itself), you need to replace any `&` 
 
 The recommended way to host a collaborative note book, e.g. for taking meeting minutes
 is to use [CodiMD](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-documentation), which is
-a collaborative ediitng tool utilising Markdown directly. This makes it trivial to move
+a collaborative editing tool utilising Markdown directly. This makes it trivial to move
 the content into the HSF website for archiving.
 
 CERN has its own [CodiMD instance](https://codimd.web.cern.ch/), but currently this only

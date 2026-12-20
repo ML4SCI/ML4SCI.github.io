@@ -19,7 +19,7 @@ Simply copy the template at the bottom of this page and modify it to include you
 
 Either
 
-* Find your profile [on github](https://github.com/HSF/hsf.github.io/tree/master/_profiles) (``first_name_last_name.md``), copy it to a text file, make your modifcations and send your new version to the conveners via email
+* Find your profile [on github](https://github.com/HSF/hsf.github.io/tree/master/_profiles) (``first_name_last_name.md``), copy it to a text file, make your modifications and send your new version to the conveners via email
 * (**preferred**) fork the github repository, update your information in ``_profiles/first_name_last_name.md`` and open a pull request
 
 ## The template
@@ -30,7 +30,7 @@ Either
 
 ### Notes
 
-* If you have specified your [gravatar](https://gravatar.com/) (a free service for global avatar synchornization), we will take your profile picture from there. Else, the profile picture will be taken from your [github](https://github.com) profile (if specified). If the latter is not specified either, you will have a blank profile picture showing an [octocat](https://en.wikipedia.org/wiki/GitHub#Mascot).
+* If you have specified your [gravatar](https://gravatar.com/) (a free service for global avatar synchronization), we will take your profile picture from there. Else, the profile picture will be taken from your [github](https://github.com) profile (if specified). If the latter is not specified either, you will have a blank profile picture showing an [octocat](https://en.wikipedia.org/wiki/GitHub#Mascot).
 * If you don't know your gravatar email hash, you can [use this page](https://en.gravatar.com/site/check/) (or look [here](https://en.gravatar.com/site/implement/hash/) for more background information about the hashing)
 
 ### Working group specific settings
