@@ -4,7 +4,7 @@ layout: gsoc_proposal
 project: EXXA
 year: 2026
 organization:
- - University of Alabama
+ - Alabama
  - Oxford University
 ---
 
